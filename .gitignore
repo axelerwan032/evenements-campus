@@ -1,0 +1,38 @@
+# Dépendances
+node_modules/
+.pnpm-store/
+
+# Builds et rapports
+dist/
+build/
+coverage/
+*.tsbuildinfo
+.vite/
+
+# Expo / React Native
+.expo/
+.expo-shared/
+web-build/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Variables d'environnement (les secrets ne sont jamais versionnés)
+.env
+.env.*
+!.env.example
+
+# Journaux
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Système et éditeurs
+.DS_Store
+Thumbs.db
+.idea/
+
+# Script local de génération du cahier des charges (non versionné)
+docs/cahier-des-charges/build_cdc.py
